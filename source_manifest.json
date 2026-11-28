@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "size": 16398,
-      "sha256": "602d47587c87da8938cb4173b4001e0dd86a299f6b096ba6e4c495f4e014511b"
+      "size": 16263,
+      "sha256": "d3242bdf5efc3739d203d332f90e3b70ebce3473a2985264d8c91a4387d72117"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -23,13 +23,13 @@
     },
     {
       "path": "VALIDATION.md",
-      "size": 3619,
-      "sha256": "7eeea76693c64379d9fd985f2d11db87b8781ceea91bf5fe57d2befd1f43622c"
+      "size": 3919,
+      "sha256": "e1c44d1ccc46b8dde0042979a141947dde6900771a2a1bc0f7d74bf78e4ad615"
     },
     {
       "path": "artifacts.json",
-      "size": 1500,
-      "sha256": "ede104fa65527af7c52e13ebf81d2a3d49c101c5f509d69ccbcbfc06a6b3e88b"
+      "size": 2577,
+      "sha256": "27e5b0d9cbf7efc518e71634efbc97df3849eab68379da552d1f64727d049f3b"
     },
     {
       "path": "configs/grpo-task1-bindings.json",
@@ -88,8 +88,8 @@
     },
     {
       "path": "docs/grpo-results.json",
-      "size": 60596,
-      "sha256": "9f4774e50b816c237babed2e94c7aebbe8cba0cec8cfb6a8753fb3b0451474bc"
+      "size": 61060,
+      "sha256": "8758f98c088460b2d2e49bd383d399cbb5708ac2dfe1e2875626b9c7703d94d2"
     },
     {
       "path": "dreamrl_cosmos3/__init__.py",

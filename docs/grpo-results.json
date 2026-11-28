@@ -2,7 +2,7 @@
   "format": 1,
   "evidence": "Historical complete per-episode simulator results, rechecked during code preparation; no new GPU evaluation",
   "selection": "User-identified rounds; no claim of a preregistered endpoint or best-checkpoint selection",
-  "weight_digest_scope": "Recorded evaluation snapshot digests; GRPO output weights have not been newly downloaded or published by this release",
+  "weight_digest_scope": "Original evaluation-weight digests identify historical source files; the tensor-identical neutral inference packages have new file digests recorded in their Hub manifests.",
   "tasks": [
     {
       "task_id": 1,
@@ -1354,7 +1354,12 @@
           ]
         }
       ],
-      "historical_best_selection": "Descriptive maximum over this historical run, evaluated on the same 50 reset states; not an independent held-out confirmation"
+      "historical_best_selection": "Descriptive maximum over this historical run, evaluated on the same 50 reset states; not an independent held-out confirmation",
+      "published_policy": {
+        "repo_id": "Emily-Hui-123/Cosmos-Edge-Policy-Task1",
+        "revision": "e3a8b2eb07f79076cfa7fecfa51b1765bda2b2b5",
+        "artifact_variant": "policy-task1"
+      }
     },
     {
       "task_id": 2,
@@ -2153,7 +2158,12 @@
           ]
         }
       ],
-      "historical_best_selection": "Descriptive maximum over this historical run, evaluated on the same 50 reset states; not an independent held-out confirmation"
+      "historical_best_selection": "Descriptive maximum over this historical run, evaluated on the same 50 reset states; not an independent held-out confirmation",
+      "published_policy": {
+        "repo_id": "Emily-Hui-123/Cosmos-Edge-Policy-Task2",
+        "revision": "c9487a63fe74260a070879449bbc527266a67670",
+        "artifact_variant": "policy-task2"
+      }
     }
   ]
 }

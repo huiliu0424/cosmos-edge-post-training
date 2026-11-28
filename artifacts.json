@@ -1,5 +1,5 @@
 {
-  "status": "uploading",
+  "status": "models_published",
   "models": {
     "baseline": {
       "repo_id": "Emily-Hui-123/Cosmos-Edge-Baseline",
@@ -15,27 +15,51 @@
     },
     "post-12k": {
       "repo_id": "Emily-Hui-123/Cosmos-Edge-Post-12k",
-      "revision": null,
-      "public": false,
-      "role": "post-trained world model"
+      "revision": "07b49d9856f450457db2ffacb29ec6ce587e1962",
+      "public": true,
+      "role": "post-trained world model",
+      "created_by_this_release": true,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "remote_model_hashes_verified": true,
+      "anonymous_download_verified": true,
+      "time": 1795877912.07493
     },
     "policy-init": {
       "repo_id": "Emily-Hui-123/Cosmos-Edge-Policy-Init",
-      "revision": null,
-      "public": false,
-      "role": "independent initial action policy"
+      "revision": "23eb9d900ae763fb619880dbc2ecba78fa31db21",
+      "public": true,
+      "role": "independent initial action policy",
+      "created_by_this_release": true,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "remote_model_hashes_verified": true,
+      "anonymous_download_verified": true,
+      "time": 1795878021.8776858
     },
     "policy-task1": {
       "repo_id": "Emily-Hui-123/Cosmos-Edge-Policy-Task1",
-      "revision": null,
-      "public": false,
-      "role": "historical best Task1 Cosmos Edge GRPO policy"
+      "revision": "e3a8b2eb07f79076cfa7fecfa51b1765bda2b2b5",
+      "public": true,
+      "role": "historical best Task1 Cosmos Edge GRPO policy",
+      "created_by_this_release": true,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "remote_model_hashes_verified": true,
+      "anonymous_download_verified": true,
+      "time": 1795878221.5479617
     },
     "policy-task2": {
       "repo_id": "Emily-Hui-123/Cosmos-Edge-Policy-Task2",
-      "revision": null,
-      "public": false,
-      "role": "historical best Task2 Cosmos Edge GRPO policy"
+      "revision": "c9487a63fe74260a070879449bbc527266a67670",
+      "public": true,
+      "role": "historical best Task2 Cosmos Edge GRPO policy",
+      "created_by_this_release": true,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "remote_model_hashes_verified": true,
+      "anonymous_download_verified": true,
+      "time": 1795878495.2735598
     }
   },
   "dependencies": {
