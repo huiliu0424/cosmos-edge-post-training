@@ -1,0 +1,868 @@
+{
+  "format": 1,
+  "evidence": "Historical complete per-episode simulator results, rechecked during code preparation; no new GPU evaluation",
+  "selection": "User-identified rounds; no claim of a preregistered endpoint or best-checkpoint selection",
+  "weight_digest_scope": "Recorded evaluation snapshot digests; GRPO output weights have not been newly downloaded or published by this release",
+  "tasks": [
+    {
+      "task_id": 1,
+      "world_model": "post-12k",
+      "policy": "Cosmos Edge Policy",
+      "selected_round": 70,
+      "results": [
+        {
+          "round": 0,
+          "optimizer_subupdates": 0,
+          "episodes": 50,
+          "successes": 21,
+          "success_rate": 0.42,
+          "recorded_eval_weights_sha256": "ceddd19d26636e59598cacc870dc715f57017c8cd33d4bc3a56f990f7c461cc3",
+          "original_result_sha256": "9a5a033abca19c40c9ce690b7b642ae4d7d9d615b413ee3e492349ac715ab028",
+          "outcomes": [
+            {
+              "reset_state_id": 0,
+              "success": false
+            },
+            {
+              "reset_state_id": 1,
+              "success": false
+            },
+            {
+              "reset_state_id": 2,
+              "success": false
+            },
+            {
+              "reset_state_id": 3,
+              "success": true
+            },
+            {
+              "reset_state_id": 4,
+              "success": false
+            },
+            {
+              "reset_state_id": 5,
+              "success": true
+            },
+            {
+              "reset_state_id": 6,
+              "success": true
+            },
+            {
+              "reset_state_id": 7,
+              "success": false
+            },
+            {
+              "reset_state_id": 8,
+              "success": true
+            },
+            {
+              "reset_state_id": 9,
+              "success": false
+            },
+            {
+              "reset_state_id": 10,
+              "success": false
+            },
+            {
+              "reset_state_id": 11,
+              "success": true
+            },
+            {
+              "reset_state_id": 12,
+              "success": false
+            },
+            {
+              "reset_state_id": 13,
+              "success": true
+            },
+            {
+              "reset_state_id": 14,
+              "success": false
+            },
+            {
+              "reset_state_id": 15,
+              "success": true
+            },
+            {
+              "reset_state_id": 16,
+              "success": false
+            },
+            {
+              "reset_state_id": 17,
+              "success": true
+            },
+            {
+              "reset_state_id": 18,
+              "success": true
+            },
+            {
+              "reset_state_id": 19,
+              "success": false
+            },
+            {
+              "reset_state_id": 20,
+              "success": false
+            },
+            {
+              "reset_state_id": 21,
+              "success": true
+            },
+            {
+              "reset_state_id": 22,
+              "success": false
+            },
+            {
+              "reset_state_id": 23,
+              "success": true
+            },
+            {
+              "reset_state_id": 24,
+              "success": false
+            },
+            {
+              "reset_state_id": 25,
+              "success": true
+            },
+            {
+              "reset_state_id": 26,
+              "success": false
+            },
+            {
+              "reset_state_id": 27,
+              "success": false
+            },
+            {
+              "reset_state_id": 28,
+              "success": true
+            },
+            {
+              "reset_state_id": 29,
+              "success": true
+            },
+            {
+              "reset_state_id": 30,
+              "success": false
+            },
+            {
+              "reset_state_id": 31,
+              "success": false
+            },
+            {
+              "reset_state_id": 32,
+              "success": true
+            },
+            {
+              "reset_state_id": 33,
+              "success": false
+            },
+            {
+              "reset_state_id": 34,
+              "success": true
+            },
+            {
+              "reset_state_id": 35,
+              "success": false
+            },
+            {
+              "reset_state_id": 36,
+              "success": false
+            },
+            {
+              "reset_state_id": 37,
+              "success": false
+            },
+            {
+              "reset_state_id": 38,
+              "success": true
+            },
+            {
+              "reset_state_id": 39,
+              "success": false
+            },
+            {
+              "reset_state_id": 40,
+              "success": false
+            },
+            {
+              "reset_state_id": 41,
+              "success": true
+            },
+            {
+              "reset_state_id": 42,
+              "success": false
+            },
+            {
+              "reset_state_id": 43,
+              "success": true
+            },
+            {
+              "reset_state_id": 44,
+              "success": false
+            },
+            {
+              "reset_state_id": 45,
+              "success": false
+            },
+            {
+              "reset_state_id": 46,
+              "success": false
+            },
+            {
+              "reset_state_id": 47,
+              "success": true
+            },
+            {
+              "reset_state_id": 48,
+              "success": false
+            },
+            {
+              "reset_state_id": 49,
+              "success": true
+            }
+          ]
+        },
+        {
+          "round": 70,
+          "optimizer_subupdates": 210,
+          "episodes": 50,
+          "successes": 40,
+          "success_rate": 0.8,
+          "recorded_eval_weights_sha256": "9df77e1b43164628b1acb56d328b9145a96d1693c9ffe9958f726d4a680227e1",
+          "original_result_sha256": "1fee036c592e553986f4719a90971a10bc4e060b58289cafd110945cf498b01f",
+          "outcomes": [
+            {
+              "reset_state_id": 0,
+              "success": true
+            },
+            {
+              "reset_state_id": 1,
+              "success": true
+            },
+            {
+              "reset_state_id": 2,
+              "success": true
+            },
+            {
+              "reset_state_id": 3,
+              "success": false
+            },
+            {
+              "reset_state_id": 4,
+              "success": true
+            },
+            {
+              "reset_state_id": 5,
+              "success": false
+            },
+            {
+              "reset_state_id": 6,
+              "success": true
+            },
+            {
+              "reset_state_id": 7,
+              "success": true
+            },
+            {
+              "reset_state_id": 8,
+              "success": true
+            },
+            {
+              "reset_state_id": 9,
+              "success": false
+            },
+            {
+              "reset_state_id": 10,
+              "success": true
+            },
+            {
+              "reset_state_id": 11,
+              "success": true
+            },
+            {
+              "reset_state_id": 12,
+              "success": true
+            },
+            {
+              "reset_state_id": 13,
+              "success": true
+            },
+            {
+              "reset_state_id": 14,
+              "success": true
+            },
+            {
+              "reset_state_id": 15,
+              "success": true
+            },
+            {
+              "reset_state_id": 16,
+              "success": true
+            },
+            {
+              "reset_state_id": 17,
+              "success": true
+            },
+            {
+              "reset_state_id": 18,
+              "success": true
+            },
+            {
+              "reset_state_id": 19,
+              "success": true
+            },
+            {
+              "reset_state_id": 20,
+              "success": false
+            },
+            {
+              "reset_state_id": 21,
+              "success": true
+            },
+            {
+              "reset_state_id": 22,
+              "success": true
+            },
+            {
+              "reset_state_id": 23,
+              "success": true
+            },
+            {
+              "reset_state_id": 24,
+              "success": true
+            },
+            {
+              "reset_state_id": 25,
+              "success": true
+            },
+            {
+              "reset_state_id": 26,
+              "success": true
+            },
+            {
+              "reset_state_id": 27,
+              "success": true
+            },
+            {
+              "reset_state_id": 28,
+              "success": true
+            },
+            {
+              "reset_state_id": 29,
+              "success": true
+            },
+            {
+              "reset_state_id": 30,
+              "success": true
+            },
+            {
+              "reset_state_id": 31,
+              "success": false
+            },
+            {
+              "reset_state_id": 32,
+              "success": true
+            },
+            {
+              "reset_state_id": 33,
+              "success": true
+            },
+            {
+              "reset_state_id": 34,
+              "success": true
+            },
+            {
+              "reset_state_id": 35,
+              "success": true
+            },
+            {
+              "reset_state_id": 36,
+              "success": false
+            },
+            {
+              "reset_state_id": 37,
+              "success": true
+            },
+            {
+              "reset_state_id": 38,
+              "success": true
+            },
+            {
+              "reset_state_id": 39,
+              "success": true
+            },
+            {
+              "reset_state_id": 40,
+              "success": true
+            },
+            {
+              "reset_state_id": 41,
+              "success": false
+            },
+            {
+              "reset_state_id": 42,
+              "success": false
+            },
+            {
+              "reset_state_id": 43,
+              "success": true
+            },
+            {
+              "reset_state_id": 44,
+              "success": true
+            },
+            {
+              "reset_state_id": 45,
+              "success": false
+            },
+            {
+              "reset_state_id": 46,
+              "success": false
+            },
+            {
+              "reset_state_id": 47,
+              "success": true
+            },
+            {
+              "reset_state_id": 48,
+              "success": true
+            },
+            {
+              "reset_state_id": 49,
+              "success": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 2,
+      "world_model": "post-12k",
+      "policy": "Cosmos Edge Policy",
+      "selected_round": 20,
+      "results": [
+        {
+          "round": 0,
+          "optimizer_subupdates": 0,
+          "episodes": 50,
+          "successes": 37,
+          "success_rate": 0.74,
+          "recorded_eval_weights_sha256": "ceddd19d26636e59598cacc870dc715f57017c8cd33d4bc3a56f990f7c461cc3",
+          "original_result_sha256": "4c149a5e54db089be07864495718daa41f2889a0084d38a210c42493db639e57",
+          "outcomes": [
+            {
+              "reset_state_id": 0,
+              "success": false
+            },
+            {
+              "reset_state_id": 1,
+              "success": true
+            },
+            {
+              "reset_state_id": 2,
+              "success": false
+            },
+            {
+              "reset_state_id": 3,
+              "success": true
+            },
+            {
+              "reset_state_id": 4,
+              "success": true
+            },
+            {
+              "reset_state_id": 5,
+              "success": true
+            },
+            {
+              "reset_state_id": 6,
+              "success": false
+            },
+            {
+              "reset_state_id": 7,
+              "success": true
+            },
+            {
+              "reset_state_id": 8,
+              "success": false
+            },
+            {
+              "reset_state_id": 9,
+              "success": false
+            },
+            {
+              "reset_state_id": 10,
+              "success": false
+            },
+            {
+              "reset_state_id": 11,
+              "success": true
+            },
+            {
+              "reset_state_id": 12,
+              "success": true
+            },
+            {
+              "reset_state_id": 13,
+              "success": false
+            },
+            {
+              "reset_state_id": 14,
+              "success": true
+            },
+            {
+              "reset_state_id": 15,
+              "success": true
+            },
+            {
+              "reset_state_id": 16,
+              "success": false
+            },
+            {
+              "reset_state_id": 17,
+              "success": true
+            },
+            {
+              "reset_state_id": 18,
+              "success": true
+            },
+            {
+              "reset_state_id": 19,
+              "success": true
+            },
+            {
+              "reset_state_id": 20,
+              "success": true
+            },
+            {
+              "reset_state_id": 21,
+              "success": false
+            },
+            {
+              "reset_state_id": 22,
+              "success": false
+            },
+            {
+              "reset_state_id": 23,
+              "success": true
+            },
+            {
+              "reset_state_id": 24,
+              "success": true
+            },
+            {
+              "reset_state_id": 25,
+              "success": true
+            },
+            {
+              "reset_state_id": 26,
+              "success": true
+            },
+            {
+              "reset_state_id": 27,
+              "success": true
+            },
+            {
+              "reset_state_id": 28,
+              "success": false
+            },
+            {
+              "reset_state_id": 29,
+              "success": true
+            },
+            {
+              "reset_state_id": 30,
+              "success": true
+            },
+            {
+              "reset_state_id": 31,
+              "success": true
+            },
+            {
+              "reset_state_id": 32,
+              "success": true
+            },
+            {
+              "reset_state_id": 33,
+              "success": true
+            },
+            {
+              "reset_state_id": 34,
+              "success": true
+            },
+            {
+              "reset_state_id": 35,
+              "success": true
+            },
+            {
+              "reset_state_id": 36,
+              "success": true
+            },
+            {
+              "reset_state_id": 37,
+              "success": true
+            },
+            {
+              "reset_state_id": 38,
+              "success": false
+            },
+            {
+              "reset_state_id": 39,
+              "success": true
+            },
+            {
+              "reset_state_id": 40,
+              "success": true
+            },
+            {
+              "reset_state_id": 41,
+              "success": true
+            },
+            {
+              "reset_state_id": 42,
+              "success": true
+            },
+            {
+              "reset_state_id": 43,
+              "success": true
+            },
+            {
+              "reset_state_id": 44,
+              "success": true
+            },
+            {
+              "reset_state_id": 45,
+              "success": false
+            },
+            {
+              "reset_state_id": 46,
+              "success": true
+            },
+            {
+              "reset_state_id": 47,
+              "success": true
+            },
+            {
+              "reset_state_id": 48,
+              "success": true
+            },
+            {
+              "reset_state_id": 49,
+              "success": true
+            }
+          ]
+        },
+        {
+          "round": 20,
+          "optimizer_subupdates": 60,
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98,
+          "recorded_eval_weights_sha256": "998754529dbbef4fe84a4563c3c4ea0abee11caf69ec304e392d6df8f7b375bd",
+          "original_result_sha256": "5ba2b81b0fbd0e4d4353552b2453be072295fad7a8ec6d899eece3aeecdb9d1f",
+          "outcomes": [
+            {
+              "reset_state_id": 0,
+              "success": true
+            },
+            {
+              "reset_state_id": 1,
+              "success": true
+            },
+            {
+              "reset_state_id": 2,
+              "success": true
+            },
+            {
+              "reset_state_id": 3,
+              "success": true
+            },
+            {
+              "reset_state_id": 4,
+              "success": true
+            },
+            {
+              "reset_state_id": 5,
+              "success": true
+            },
+            {
+              "reset_state_id": 6,
+              "success": true
+            },
+            {
+              "reset_state_id": 7,
+              "success": true
+            },
+            {
+              "reset_state_id": 8,
+              "success": true
+            },
+            {
+              "reset_state_id": 9,
+              "success": true
+            },
+            {
+              "reset_state_id": 10,
+              "success": false
+            },
+            {
+              "reset_state_id": 11,
+              "success": true
+            },
+            {
+              "reset_state_id": 12,
+              "success": true
+            },
+            {
+              "reset_state_id": 13,
+              "success": true
+            },
+            {
+              "reset_state_id": 14,
+              "success": true
+            },
+            {
+              "reset_state_id": 15,
+              "success": true
+            },
+            {
+              "reset_state_id": 16,
+              "success": true
+            },
+            {
+              "reset_state_id": 17,
+              "success": true
+            },
+            {
+              "reset_state_id": 18,
+              "success": true
+            },
+            {
+              "reset_state_id": 19,
+              "success": true
+            },
+            {
+              "reset_state_id": 20,
+              "success": true
+            },
+            {
+              "reset_state_id": 21,
+              "success": true
+            },
+            {
+              "reset_state_id": 22,
+              "success": true
+            },
+            {
+              "reset_state_id": 23,
+              "success": true
+            },
+            {
+              "reset_state_id": 24,
+              "success": true
+            },
+            {
+              "reset_state_id": 25,
+              "success": true
+            },
+            {
+              "reset_state_id": 26,
+              "success": true
+            },
+            {
+              "reset_state_id": 27,
+              "success": true
+            },
+            {
+              "reset_state_id": 28,
+              "success": true
+            },
+            {
+              "reset_state_id": 29,
+              "success": true
+            },
+            {
+              "reset_state_id": 30,
+              "success": true
+            },
+            {
+              "reset_state_id": 31,
+              "success": true
+            },
+            {
+              "reset_state_id": 32,
+              "success": true
+            },
+            {
+              "reset_state_id": 33,
+              "success": true
+            },
+            {
+              "reset_state_id": 34,
+              "success": true
+            },
+            {
+              "reset_state_id": 35,
+              "success": true
+            },
+            {
+              "reset_state_id": 36,
+              "success": true
+            },
+            {
+              "reset_state_id": 37,
+              "success": true
+            },
+            {
+              "reset_state_id": 38,
+              "success": true
+            },
+            {
+              "reset_state_id": 39,
+              "success": true
+            },
+            {
+              "reset_state_id": 40,
+              "success": true
+            },
+            {
+              "reset_state_id": 41,
+              "success": true
+            },
+            {
+              "reset_state_id": 42,
+              "success": true
+            },
+            {
+              "reset_state_id": 43,
+              "success": true
+            },
+            {
+              "reset_state_id": 44,
+              "success": true
+            },
+            {
+              "reset_state_id": 45,
+              "success": true
+            },
+            {
+              "reset_state_id": 46,
+              "success": true
+            },
+            {
+              "reset_state_id": 47,
+              "success": true
+            },
+            {
+              "reset_state_id": 48,
+              "success": true
+            },
+            {
+              "reset_state_id": 49,
+              "success": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

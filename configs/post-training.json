@@ -1,0 +1,60 @@
+{
+  "span": 4,
+  "local_blocks": 4,
+  "target_step": 12000,
+  "save_every": 1000,
+  "benchmark_steps": 40,
+  "student_lr": 2e-06,
+  "seed": 42,
+  "world_size": 8,
+  "calibration_global_windows": 64,
+  "critic_warmup_steps": 400,
+  "critic_updates_per_step": 2,
+  "target_gradient_ratio": 0.1,
+  "weight_ramp_steps": 200,
+  "time_grid": [
+    1.0,
+    0.75,
+    0.5,
+    0.25,
+    0.0
+  ],
+  "compile": false,
+  "activation_checkpointing": "none",
+  "tuning": {
+    "boundary_cache": true,
+    "retain_parameters": true,
+    "cpu_timestep": true,
+    "batch_fake_rollouts": false,
+    "feature_checkpointing": false,
+    "reuse_boundary_rgb": true,
+    "cache_initial_features": true
+  },
+  "total_trajectory_chunks": 15,
+  "feature_encoders": {
+    "vjepa": [
+      "V-JEPA 2 ViT-L"
+    ],
+    "dual": [
+      "V-JEPA 2 ViT-L",
+      "VideoMAE v2 ViT-g"
+    ]
+  },
+  "feature_revision": 2,
+  "rms_feature_metric": true,
+  "gp_weight": 10.0,
+  "action_interaction": false,
+  "adaptive_weight": true,
+  "balance_every": 10,
+  "balance_ema_beta": 0.9,
+  "max_gradient_ratio": 0.2,
+  "critic_type": "conditional_cross_attention",
+  "critic_config": {
+    "hidden": 256,
+    "heads": 4,
+    "layers": 2,
+    "spatial_grid": 4
+  },
+  "cap_every_step": true,
+  "record_parity_gradients": true
+}

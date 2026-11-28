@@ -1,0 +1,21 @@
+{
+  "action": "executed_libero7_to_raw_rot6d10",
+  "canvas": [
+    256,
+    512
+  ],
+  "frames": 17,
+  "framework_commit": "67a53a1160088b4806220515b71c380c3cd3aed9",
+  "guidance": 1,
+  "load_training_state": false,
+  "loader": "dreamrl_cosmos3.joint_policy_fd_eval.model.load_edge",
+  "sampler": "first_order_rectified_flow_euler",
+  "seed": 42,
+  "time_grid": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+  ]
+}

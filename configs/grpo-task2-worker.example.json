@@ -1,0 +1,20 @@
+{
+  "task_id": 2,
+  "resolved_config": "/data/private/task2.json",
+  "source_roots": [
+    "/code/cosmos-edge-post-training/grpo/task2/task2_runtime_compat",
+    "/code/cosmos-edge-post-training/grpo/task2",
+    "/code/cosmos-edge-post-training/grpo/task2/backend",
+    "/code/cosmos-edge-post-training/vendor/framework"
+  ],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "DREAMRL_RUN_CONTRACT": "/data/private/contract.json",
+    "WAN_VAE_PATH": "/data/assets/Wan2.2_VAE.pth",
+    "COSMOS3_EDGE_PROCESSOR_ROOT": "/data/assets/processor",
+    "COSMOS3_EDGE_PROCESSOR_MANIFEST_SHA256": "REQUIRED",
+    "TASK2_FD_RUNTIME_ROOT": "/data/runtime/fd",
+    "EDGE_RELEASE_RM_URI": "REQUIRED",
+    "TASK2_FD10000_FRAMEWORK_ROOT": "/code/cosmos-edge-post-training/vendor/fd-framework"
+  }
+}

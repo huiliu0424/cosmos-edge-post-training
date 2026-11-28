@@ -1,0 +1,28 @@
+{
+  "status": "prepared_not_uploaded",
+  "models": {
+    "baseline": {
+      "repo_id": "Emily-Hui-123/Cosmos-Edge-Baseline",
+      "revision": null,
+      "public": false,
+      "role": "world-model initializer"
+    },
+    "post-12k": {
+      "repo_id": "Emily-Hui-123/Cosmos-Edge-Post-12k",
+      "revision": null,
+      "public": false,
+      "role": "post-trained world model"
+    },
+    "policy-init": {
+      "repo_id": "Emily-Hui-123/Cosmos-Edge-Policy-Init",
+      "revision": null,
+      "public": false,
+      "role": "independent initial action policy"
+    }
+  },
+  "dependencies": {
+    "reward_model": "Separate frozen checkpoint required",
+    "rollout_dataset": "Fixed paired rollout dataset required for exact post-training replay",
+    "initial_observation_pools": "50 states per task, with matching language/cache identities"
+  }
+}

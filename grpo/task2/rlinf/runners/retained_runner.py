@@ -1,0 +1,48 @@
+"""Serialize training and exact-state evaluation on one retained allocation."""
+import json
+from pathlib import Path
+
+from rlinf.runners.task2_paired_runner import Task2PairedRunner
+from rlinf.utils.task2_paired_io import write_json
+from rlinf.utils.task2_paired_recovery import state_digest
+
+
+class RetainedRunner(Task2PairedRunner):
+    def _maybe_eval_and_checkpoint(self, step):
+        result = super()._maybe_eval_and_checkpoint(step)
+        if self.global_step == int(self.cfg.runner.task2_paired.segment_end):
+            self._eval_early_stop_requested = True
+        return result
+
+    def _write_task2_fd10000_training_complete(self):
+        """Verify a resumable segment boundary without claiming the full run finished."""
+        self._advance_checkpoint_pipeline(wait=True)
+        self._join_snapshot_publication()
+        paired = self.cfg.runner.task2_paired
+        if self.global_step != int(paired.segment_end):
+            raise RuntimeError('Training did not reach its sealed segment boundary')
+        from rlinf.utils.checkpoint_storage import validate_s3_checkpoint
+        from rlinf.utils.dcp_eval_weights import _prefetch_s3_dcp
+        uri = self._checkpoint_output_dir()
+        receipt = validate_s3_checkpoint(uri, expected_dcp_shards=8)
+        before = self.actor.paired_checkpoint_probe().wait()
+        queue_before = self._init_state_dataset_queue.state_dict()
+        staging, dcp_root = _prefetch_s3_dcp(uri, staging_root=self._paired_restore_staging_root())
+        with staging:
+            self.actor.load_checkpoint(str(dcp_root)).wait()
+        self._load_init_state_dataset_queue(uri)
+        after = self.actor.paired_checkpoint_probe().wait()
+        queue_after = self._init_state_dataset_queue.state_dict()
+        if before != after or state_digest(queue_before) != state_digest(queue_after):
+            raise RuntimeError('Segment DCP roundtrip changed live training state')
+        contract = self.cfg.runner.task2_fd10000_imagined_checkpoint_contract
+        admission = dict(kind='cosmos_rl_full_dcp_resume_admission',
+            status='admitted_for_quota_resume_only', source_run_id=str(contract.run_id),
+            target_run_id=str(contract.run_id),global_step=int(self.global_step),maximum_rounds=200,
+            dcp_shards=8,checkpoint_uri=uri,checkpoint_manifest_sha256=receipt['manifest_sha256'],
+            rank_state_sha256=state_digest(after),queue_state_sha256=state_digest(queue_after))
+        write_json(self._paired_root()/'RESUME.json',admission)
+        write_json(self._paired_root()/'SEGMENT_COMPLETE.json',dict(status='complete',
+            round=int(self.global_step),optimizer_updates=int(self.global_step)*3,
+            final=self.global_step==200,checkpoint=receipt))
+

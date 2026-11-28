@@ -1,0 +1,16 @@
+{
+  "run_id": "dreamrl-1n8g-YYYYMMDDtHHMMSSz",
+  "baseline_checkpoint": "/data/checkpoints/baseline",
+  "rollout_root": "/data/rollouts",
+  "vae_path": "/data/assets/Wan2.2_VAE.pth",
+  "processor_path": "/data/assets/processor",
+  "output_dir": "/data/outputs",
+  "control_dir": "/data/private/control",
+  "minimum_free_bytes": 751619276800,
+  "video_encoder": {
+    "path": "/data/assets/vitl.pt",
+    "source": "/data/sources/vjepa2",
+    "sha256": "5346856ec9df69487fe72a25bf2632aaa8112df33fb67708e3f7374edc1f7012",
+    "source_commit": "204698b45b3712590f06245fbfba32d3be539812"
+  }
+}

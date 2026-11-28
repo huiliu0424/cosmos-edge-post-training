@@ -1,0 +1,226 @@
+{
+  "ACTOR_MODEL_COSMOS3_SOURCE_PATH": {
+    "role": ".actor.model.cosmos3.source_path",
+    "value": "REQUIRED"
+  },
+  "ACTOR_MODEL_COSMOS3_TOKENIZER_PATH": {
+    "role": ".actor.model.cosmos3.tokenizer_path",
+    "value": "REQUIRED"
+  },
+  "ACTOR_MODEL_COSMOS3_VAE_PATH": {
+    "role": ".actor.model.cosmos3.vae_path",
+    "value": "REQUIRED"
+  },
+  "ACTOR_MODEL_LANGUAGE_CACHE_MANIFEST_PATH": {
+    "role": ".actor.model.language_cache_manifest_path",
+    "value": "REQUIRED"
+  },
+  "ACTOR_MODEL_MODEL_PATH": {
+    "role": ".actor.model.model_path",
+    "value": "REQUIRED"
+  },
+  "ENV_EVAL_VIDEO_CFG_VIDEO_BASE_DIR": {
+    "role": ".env.eval.video_cfg.video_base_dir",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_CHECKPOINT_URI": {
+    "role": ".env.train.fd.checkpoint_uri",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_CONFIG_FILE": {
+    "role": ".env.train.fd.config_file",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_CREDENTIAL_PATH": {
+    "role": ".env.train.fd.credential_path",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_FRAMEWORK_PATH": {
+    "role": ".env.train.fd.framework_path",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_SOURCE_PATH": {
+    "role": ".env.train.fd.source_path",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_INITIAL_OBSERVATION_POOL_PATH": {
+    "role": ".env.train.initial_observation_pool_path",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_REWARD_MODEL_CHECKPOINT_URI": {
+    "role": ".env.train.reward_model.checkpoint_uri",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_REWARD_MODEL_MODEL_PATH": {
+    "role": ".env.train.reward_model.model_path",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_VIDEO_CFG_VIDEO_BASE_DIR": {
+    "role": ".env.train.video_cfg.video_base_dir",
+    "value": "REQUIRED"
+  },
+  "ROLLOUT_MODEL_COSMOS3_SOURCE_PATH": {
+    "role": ".rollout.model.cosmos3.source_path",
+    "value": "REQUIRED"
+  },
+  "ROLLOUT_MODEL_COSMOS3_TOKENIZER_PATH": {
+    "role": ".rollout.model.cosmos3.tokenizer_path",
+    "value": "REQUIRED"
+  },
+  "ROLLOUT_MODEL_COSMOS3_VAE_PATH": {
+    "role": ".rollout.model.cosmos3.vae_path",
+    "value": "REQUIRED"
+  },
+  "ROLLOUT_MODEL_LANGUAGE_CACHE_MANIFEST_PATH": {
+    "role": ".rollout.model.language_cache_manifest_path",
+    "value": "REQUIRED"
+  },
+  "ROLLOUT_MODEL_MODEL_PATH": {
+    "role": ".rollout.model.model_path",
+    "value": "REQUIRED"
+  },
+  "RUNNER_ASYNC_CHECKPOINT_RUN_PREFIX": {
+    "role": ".runner.async_checkpoint.run_prefix",
+    "value": "REQUIRED"
+  },
+  "RUNNER_CHECKPOINT_PATH": {
+    "role": ".runner.checkpoint_path",
+    "value": "REQUIRED"
+  },
+  "RUNNER_EVAL_WEIGHTS_PATH": {
+    "role": ".runner.eval_weights_path",
+    "value": "REQUIRED"
+  },
+  "RUNNER_FRESH_INITIALIZATION_GATE_INITIAL_STATE_DICT_PATH": {
+    "role": ".runner.fresh_initialization_gate.initial_state_dict_path",
+    "value": "REQUIRED"
+  },
+  "RUNNER_FRESH_INITIALIZATION_GATE_REPORT_PATH": {
+    "role": ".runner.fresh_initialization_gate.report_path",
+    "value": "REQUIRED"
+  },
+  "RUNNER_GROUP_DIAGNOSTIC_ARTIFACT_ROOT": {
+    "role": ".runner.group_diagnostic.artifact_root",
+    "value": "REQUIRED"
+  },
+  "RUNNER_LOGGER_LOG_PATH": {
+    "role": ".runner.logger.log_path",
+    "value": "REQUIRED"
+  },
+  "RUNNER_PREUPDATE_DIAGNOSTIC_ARTIFACT_ROOT": {
+    "role": ".runner.preupdate_diagnostic.artifact_root",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_FD_URI": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.fd_uri",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_POLICY_INITIALIZER_URI": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.policy_initializer_uri",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_REWARD_MODEL_URI": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.reward_model_uri",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_PAIRED_EVAL_SNAPSHOT_URI": {
+    "role": ".runner.task2_paired.eval_snapshot_uri",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_PAIRED_STEP0_GATE": {
+    "role": ".runner.task2_paired.step0_gate",
+    "value": "REQUIRED"
+  },
+  "RUNNER_RETAINED_IO_SHARED_CONTROL": {
+    "role": ".runner.retained_io.shared_control",
+    "value": "REQUIRED"
+  },
+  "ACTOR_MODEL_LANGUAGE_CACHE_MANIFEST_SHA256": {
+    "role": ".actor.model.language_cache_manifest_sha256",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_CHECKPOINT_MANIFEST_SHA256": {
+    "role": ".env.train.fd.checkpoint_manifest_sha256",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_FRAMEWORK_SHA": {
+    "role": ".env.train.fd.framework_sha",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_FRAMEWORK_TREE_SHA256": {
+    "role": ".env.train.fd.framework_tree_sha256",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_SOLVER_ORACLE_SHA256": {
+    "role": ".env.train.fd.solver.oracle_sha256",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_SOURCE_SHA": {
+    "role": ".env.train.fd.source_sha",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_FD_SOURCE_TREE_SHA256": {
+    "role": ".env.train.fd.source_tree_sha256",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_INITIAL_OBSERVATION_POOL_COMPLETION_SHA256": {
+    "role": ".env.train.initial_observation_pool_completion_sha256",
+    "value": "REQUIRED"
+  },
+  "ENV_TRAIN_INITIAL_OBSERVATION_POOL_MANIFEST_SHA256": {
+    "role": ".env.train.initial_observation_pool_manifest_sha256",
+    "value": "REQUIRED"
+  },
+  "ROLLOUT_MODEL_LANGUAGE_CACHE_MANIFEST_SHA256": {
+    "role": ".rollout.model.language_cache_manifest_sha256",
+    "value": "REQUIRED"
+  },
+  "RUNNER_FRESH_INITIALIZATION_GATE_INITIAL_STATE_DICT_METADATA_SHA256": {
+    "role": ".runner.fresh_initialization_gate.initial_state_dict_metadata_sha256",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_COSMOS_TREE_SHA256": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.cosmos_tree_sha256",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_FD_FRAMEWORK_SHA": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.fd_framework_sha",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_FD_MANIFEST_SHA256": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.fd_manifest_sha256",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_FD_SOLVER_ORACLE_SHA256": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.fd_solver.oracle_sha256",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_POLICY_INITIALIZER_MANIFEST_SHA256": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.policy_initializer_manifest_sha256",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_FD10000_IMAGINED_CHECKPOINT_CONTRACT_RLINF_TREE_SHA256": {
+    "role": ".runner.task2_fd10000_imagined_checkpoint_contract.rlinf_tree_sha256",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_PAIRED_SOURCE_COSMOS_SHA": {
+    "role": ".runner.task2_paired.source.cosmos_sha",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_PAIRED_SOURCE_HISTORICAL_COSMOS_SHA": {
+    "role": ".runner.task2_paired.source.historical_cosmos_sha",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_PAIRED_SOURCE_HISTORICAL_RLINF_SHA": {
+    "role": ".runner.task2_paired.source.historical_rlinf_sha",
+    "value": "REQUIRED"
+  },
+  "RUNNER_TASK2_PAIRED_SOURCE_RLINF_SHA": {
+    "role": ".runner.task2_paired.source.rlinf_sha",
+    "value": "REQUIRED"
+  },
+  "POLICY_INIT_MANIFEST_SHA256": {
+    "role": "public policy-init manifest SHA-256",
+    "value": "REQUIRED"
+  }
+}
