@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "size": 16821,
-      "sha256": "5005b1082cc46c740f21df61d11bf0349c2dd2d876a89cc3b370b4545fa82a28"
+      "size": 16398,
+      "sha256": "602d47587c87da8938cb4173b4001e0dd86a299f6b096ba6e4c495f4e014511b"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -23,13 +23,13 @@
     },
     {
       "path": "VALIDATION.md",
-      "size": 3595,
-      "sha256": "e3b59fbfaa01169b02ee77abb9ae6e9f2f81cea488eb65f31386b345cfe74ffb"
+      "size": 3619,
+      "sha256": "7eeea76693c64379d9fd985f2d11db87b8781ceea91bf5fe57d2befd1f43622c"
     },
     {
       "path": "artifacts.json",
-      "size": 850,
-      "sha256": "2b9e79f9f29120e83a608be9ab0f5240ad84c59ed940db0b8fffd75963347dc4"
+      "size": 1500,
+      "sha256": "ede104fa65527af7c52e13ebf81d2a3d49c101c5f509d69ccbcbfc06a6b3e88b"
     },
     {
       "path": "configs/grpo-task1-bindings.json",
@@ -44,7 +44,7 @@
     {
       "path": "configs/grpo-task1.json",
       "size": 30590,
-      "sha256": "6a2318a04ca4edbf5ef95274aa9c79dee107d1f15e6e03a7d8001fbe0413e273"
+      "sha256": "8e63184c3e9d8c4f4df91a793c4d69d90d63f2a171b6ce902c654f5860da6b0d"
     },
     {
       "path": "configs/grpo-task2-bindings.json",
@@ -59,7 +59,7 @@
     {
       "path": "configs/grpo-task2.json",
       "size": 35877,
-      "sha256": "c609e710436ccf3b77831726bbfb25becfbd03c7b64d0b7d383c50fc59c1c964"
+      "sha256": "9ff4858491edd7569db4b88005edca858f2986658448272ec12b93e2b6ce953a"
     },
     {
       "path": "configs/native-post-training.json",
@@ -83,13 +83,13 @@
     },
     {
       "path": "docs/GRPO_SCOPE.md",
-      "size": 5336,
-      "sha256": "521d8822bca1264451801899868cf046ae7dc441c8baf66c35e55790af6eb3d1"
+      "size": 4428,
+      "sha256": "b5068ceadd226312bafd54cf3cd87e39be7d6d23f8cb52f7bb1f093f3f83165f"
     },
     {
       "path": "docs/grpo-results.json",
-      "size": 60601,
-      "sha256": "e443f496ce1c14d009e5c149e56a9b541b7838647be0994fbaf857a98e8502fc"
+      "size": 60596,
+      "sha256": "9f4774e50b816c237babed2e94c7aebbe8cba0cec8cfb6a8753fb3b0451474bc"
     },
     {
       "path": "dreamrl_cosmos3/__init__.py",
@@ -7194,7 +7194,7 @@
     {
       "path": "tests/test_release_contracts.py",
       "size": 6809,
-      "sha256": "9dbf170531d83d9a21a3bfcc95f5417e8175c8caed7ce9c88c129450c69d11e2"
+      "sha256": "d9ca4032c08b36b6462aa4160987be5e35c704db8accd6384d1413f24fc6174b"
     },
     {
       "path": "tools/__init__.py",
@@ -7208,8 +7208,8 @@
     },
     {
       "path": "tools/download_models.py",
-      "size": 1195,
-      "sha256": "97757563cee655821f123b18a592b6117c6720d149e8838ecaaa7485e3448201"
+      "size": 1225,
+      "sha256": "18f81cbe615c7ea555c294ed60eea723a2a003b457a4be05d44c4a0d482912e4"
     },
     {
       "path": "tools/render.py",

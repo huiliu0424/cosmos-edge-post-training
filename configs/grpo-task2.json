@@ -1557,7 +1557,7 @@
         199,
         200
       ],
-      "segment_end": 20,
+      "segment_end": 16,
       "step0_evaluation_mode": "asynchronous",
       "restore_staging_root": "${RUNNER_TASK2_PAIRED_RESTORE_STAGING_ROOT}"
     },

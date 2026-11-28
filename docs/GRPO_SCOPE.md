@@ -12,28 +12,24 @@ The selected experiment uses `libero_spatial`, Cosmos Edge Policy as the trainab
 
 The retained RLinf tree also has upstream OpenPI and other model adapters. They are not selected here. `tools.run_grpo` checks actor/rollout model types and requires LIBERO-Spatial evaluation.
 
-## Selected rounds and historical evidence
+## Historical simulator results
 
-| Task | Selected policy round | Optimizer subupdates | Initial simulator success | Selected simulator success |
-| --- | --- | --- | --- | --- |
-| Task1 | 70 | 210 | 21/50 (42%) | 40/50 (80%) |
-| Task2 | 20 | 60 | 37/50 (74%) | 49/50 (98%) |
+| Task | Initial success | Historical best success |
+| --- | --- | --- |
+| Task1 | 21/50 (42%) | 44/50 (88%) |
+| Task2 | 37/50 (74%) | 50/50 (100%) |
 
-The four canonical result files are marked complete. Their individual episode outcomes sum to these counts; each contains exactly the requested task and reset IDs 0 through 49. Frozen-model receipts identify the same post-12k artifact for both tasks and both endpoints. The initial evaluation-weight digest is also identical across tasks. Recorded updated-policy weight digests and per-episode outcomes are in [grpo-results.json](grpo-results.json).
+All per-episode outcomes were rechecked across 101 complete Task1 evaluations and 22 Task2 evaluations. Each contains exactly its requested task and reset IDs 0–49 and identifies the same frozen post-12k artifact. The initial evaluation-weight digest is identical across tasks. Audited curves, best-checkpoint outcomes and recorded original evaluation-weight digests are in `grpo-results.json`.
 
-These are user-selected historical reference checkpoints, not newly run results or a claim of preregistered selection. The underlying campaigns can continue beyond these selected rounds. A checkpoint's presence and recorded weight digest do not mean its trained policy weights were re-downloaded or published with this code release. The three intended model downloads remain baseline world model, post-12k world model and policy-init.
+The best values are descriptive maxima over repeatedly evaluated reset states. They are not a preregistered endpoint claim, a new evaluation or independent held-out confirmation. The released trained-policy packages preserve the best checkpoints' tensor contents while removing serialization metadata; their new file digests therefore differ from the historical evaluation-file digests.
 
-## Historical best versus selected checkpoint
+## Reproduction counters and checkpoint boundary
 
-Task1's historical maximum is **44/50 = 88% at round 72** (216 optimizer subupdates). Task2's is **50/50 = 100% at round 16** (48 optimizer subupdates). All per-episode outcomes were rechecked for 101 complete Task1 evaluations and 22 complete Task2 evaluations. Each evaluation contains the exact 50 task/reset identities and the same frozen C-group post-12k world-model identity.
+The best policy checkpoints correspond to Task1 round 72 and Task2 round 16. These counters remain here as technical checkpoint-selection details; the result report does not include a round column. The earlier approximate round-70 / round-20 reference points were replaced by these verified best checkpoints.
 
-These maxima describe the best checkpoint on the same repeatedly evaluated 50 reset states; they are not independently confirmed held-out estimates. They differ from the round-70 / round-20 reference checkpoints above. `grpo-results.json` contains the audited curves, best-checkpoint outcomes and recorded evaluation-weight digests. Current replay segment boundaries remain 70 / 20. Reaching the Task1 historical-best checkpoint would require continuing to round 72; Task2's round-16 checkpoint is saved within the existing segment.
+A round collects/retains imagined trajectories and performs three denoising-step optimizer subupdates. The selected boundaries correspond to 216 / 48 subupdates. Simulator episodes and diffusion transitions are different counters. `12k` refers to the earlier world-model post-training stage.
 
-## Stop at the selected boundary without changing the schedule contract
-
-A round collects/retains imagined trajectories and performs three denoising-step optimizer subupdates. Simulator episodes, diffusion sampling transitions and optimizer subupdates are different counters.
-
-The retained templates keep their original schedule maxima and matching guards (100 rounds for Task1; 200 for Task2). Their replay segment boundaries are now 70 and 20. `RetainedRunner._maybe_eval_and_checkpoint` finishes the boundary checkpoint, then requests early stop at `runner.task2_paired.segment_end`. Its completion path checks a full-state round trip and records a resumable segment; it does not claim the original full budget completed. Do not change only `runner.max_steps` to select a checkpoint.
+The templates retain original schedule maxima and matching guards (100 / 200 rounds), with `runner.task2_paired.segment_end` set to 72 / 16. `RetainedRunner._maybe_eval_and_checkpoint` finishes the selected checkpoint, then requests early stop. The completion path verifies a full-state round trip and records a resumable segment. Do not select an endpoint by changing only `runner.max_steps`.
 
 ## Matched runtime and resource layout
 

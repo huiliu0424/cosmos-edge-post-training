@@ -1148,7 +1148,7 @@
         99,
         100
       ],
-      "segment_end": 70
+      "segment_end": 72
     },
     "task_type": "embodied",
     "use_training_pipeline": false,

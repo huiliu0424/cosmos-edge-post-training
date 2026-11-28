@@ -2,7 +2,7 @@
 import argparse,json
 from pathlib import Path
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--variant",choices=["baseline","post-12k","policy-init"],required=True);p.add_argument("--destination",type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--variant",choices=["baseline","post-12k","policy-init","policy-task1","policy-task2"],required=True);p.add_argument("--destination",type=Path,required=True);a=p.parse_args()
     root=Path(__file__).resolve().parents[1]
     record=json.loads((root/"artifacts.json").read_text())["models"][a.variant]
     if not record["revision"]or not record["public"]:raise SystemExit("Model upload and public download verification are pending")

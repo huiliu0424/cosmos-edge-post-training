@@ -106,7 +106,7 @@ def test_release_entry_accepts_cosmos_and_rejects_other_policies(task):
         validate_policy_scope(other, task)
 
 
-@pytest.mark.parametrize("task, endpoint", [(1, 70), (2, 20)])
+@pytest.mark.parametrize("task, endpoint", [(1, 72), (2, 16)])
 def test_selected_checkpoint_boundary_stops_the_actual_runner(task, endpoint):
     from types import SimpleNamespace
     cfg = json.loads((ROOT / f"configs/grpo-task{task}.json").read_text())

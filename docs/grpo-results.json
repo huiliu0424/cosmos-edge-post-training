@@ -8,7 +8,7 @@
       "task_id": 1,
       "world_model": "post-12k",
       "policy": "Cosmos Edge Policy",
-      "selected_round": 70,
+      "selected_round": 72,
       "results": [
         {
           "round": 0,
@@ -222,13 +222,12 @@
           ]
         },
         {
-          "round": 70,
-          "optimizer_subupdates": 210,
+          "round": 72,
+          "successes": 44,
           "episodes": 50,
-          "successes": 40,
-          "success_rate": 0.8,
-          "recorded_eval_weights_sha256": "9df77e1b43164628b1acb56d328b9145a96d1693c9ffe9958f726d4a680227e1",
-          "original_result_sha256": "1fee036c592e553986f4719a90971a10bc4e060b58289cafd110945cf498b01f",
+          "success_rate": 0.88,
+          "original_result_sha256": "38eac6b3f9b3095479e500d863fe738104ff0ef78fd3c5c02d8da05d18c5aaa1",
+          "recorded_eval_weights_sha256": "976155fb4b604ab402d62293a594be882fe9651023b4209ed683fb4009b1720f",
           "outcomes": [
             {
               "reset_state_id": 0,
@@ -244,7 +243,7 @@
             },
             {
               "reset_state_id": 3,
-              "success": false
+              "success": true
             },
             {
               "reset_state_id": 4,
@@ -252,7 +251,7 @@
             },
             {
               "reset_state_id": 5,
-              "success": false
+              "success": true
             },
             {
               "reset_state_id": 6,
@@ -356,11 +355,11 @@
             },
             {
               "reset_state_id": 31,
-              "success": false
+              "success": true
             },
             {
               "reset_state_id": 32,
-              "success": true
+              "success": false
             },
             {
               "reset_state_id": 33,
@@ -396,7 +395,7 @@
             },
             {
               "reset_state_id": 41,
-              "success": false
+              "success": true
             },
             {
               "reset_state_id": 42,
@@ -416,7 +415,7 @@
             },
             {
               "reset_state_id": 46,
-              "success": false
+              "success": true
             },
             {
               "reset_state_id": 47,
@@ -430,7 +429,8 @@
               "reset_state_id": 49,
               "success": true
             }
-          ]
+          ],
+          "optimizer_subupdates": 216
         }
       ],
       "historical_curve": [
@@ -1360,7 +1360,7 @@
       "task_id": 2,
       "world_model": "post-12k",
       "policy": "Cosmos Edge Policy",
-      "selected_round": 20,
+      "selected_round": 16,
       "results": [
         {
           "round": 0,
@@ -1574,13 +1574,12 @@
           ]
         },
         {
-          "round": 20,
-          "optimizer_subupdates": 60,
+          "round": 16,
+          "successes": 50,
           "episodes": 50,
-          "successes": 49,
-          "success_rate": 0.98,
-          "recorded_eval_weights_sha256": "998754529dbbef4fe84a4563c3c4ea0abee11caf69ec304e392d6df8f7b375bd",
-          "original_result_sha256": "5ba2b81b0fbd0e4d4353552b2453be072295fad7a8ec6d899eece3aeecdb9d1f",
+          "success_rate": 1.0,
+          "original_result_sha256": "7e7e4e762fba4cd39415a6a6c8c4bd68f2ad2705e1eada5fffe1c592519c7c1c",
+          "recorded_eval_weights_sha256": "1f8df28b95f2915ce62ff4d5acd7dd11abe99f868b9ba2e4a25289ba0b4ab015",
           "outcomes": [
             {
               "reset_state_id": 0,
@@ -1624,7 +1623,7 @@
             },
             {
               "reset_state_id": 10,
-              "success": false
+              "success": true
             },
             {
               "reset_state_id": 11,
@@ -1782,7 +1781,8 @@
               "reset_state_id": 49,
               "success": true
             }
-          ]
+          ],
+          "optimizer_subupdates": 48
         }
       ],
       "historical_curve": [

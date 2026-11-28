@@ -4,17 +4,21 @@ Code for **baseline world model → forward-dynamics post-training → policy GR
 
 This release starts from an existing baseline checkpoint. Its construction is outside the scope of this repository. The released post-trained checkpoint corresponds to **12,000 FD post-training updates**, counted from a fresh post-training optimizer.
 
-> **Release status:** code and model-only checkpoint packages are prepared. Hugging Face upload is pending renewed authentication. Links below are reserved publication destinations, not verified downloads. See [artifacts.json](artifacts.json) and [VALIDATION.md](VALIDATION.md). The frozen reward checkpoint and fixed rollout data remain separate dependencies; the three model downloads alone do not reproduce the full pipeline.
+> **Release status:** Hugging Face uploads are in progress. Model links remain marked pending until remote hashes and anonymous downloads have been verified. See [artifacts.json](artifacts.json) and [VALIDATION.md](VALIDATION.md). Frozen reward weights, fixed data and deployment resources remain separate dependencies.
 
 ## Checkpoints
 
 | Artifact | Download destination | Use |
 | --- | --- | --- |
-| Baseline | [Cosmos-Edge-Baseline](https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Baseline) — upload pending | Initialize fresh FD post-training, or run the world-model control |
+| Baseline | [Cosmos-Edge-Baseline](https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Baseline) | Initialize fresh FD post-training, or run the world-model control |
 | Initial policy | [Cosmos-Edge-Policy-Init](https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Policy-Init) — upload pending | Independent GRPO action-policy initializer |
 | Post-trained model | [Cosmos-Edge-Post-12k](https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Post-12k) — upload pending | Frozen world model for policy GRPO |
+| Task1 policy | [Cosmos-Edge-Policy-Task1](https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Policy-Task1) — upload pending | Best historical Task1 GRPO policy |
+| Task2 policy | [Cosmos-Edge-Policy-Task2](https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Policy-Task2) — upload pending | Best historical Task2 GRPO policy |
 
-All three packages contain **model-only PyTorch Distributed Checkpoints**: `model/.metadata` plus eight `.distcp` shards, regular and EMA tensors, `manifest.json` and `SHA256SUMS`. The protocol uses **regular weights**. These are not Transformers `from_pretrained` models. Optimizer, scheduler, trainer, RNG and original storage-path metadata are excluded. They initialize fresh experiments rather than resuming an earlier optimizer.
+The baseline, post-12k and policy-init packages contain **model-only PyTorch Distributed Checkpoints**: `model/.metadata` plus eight `.distcp` shards, regular and EMA tensors, `manifest.json` and `SHA256SUMS`. The protocol uses **regular weights**. These are not Transformers `from_pretrained` models. Optimizer, scheduler, trainer, RNG and original storage-path metadata are excluded. They initialize fresh experiments rather than resuming an earlier optimizer.
+
+The two trained policy packages use a tensor-only PyTorch state dictionary, `policy.pt`, with the matching RLinf Cosmos3 wrapper key names. Build the policy with the matching task runtime and `policy-init` assets, then load this state with `weights_only=True` and `load_state_dict(..., strict=True)`. Their model cards include the loading example. They are inference checkpoints and exclude optimizer/resume state.
 
 After a model is published, use its immutable revision in `artifacts.json`, download the whole repository, and run `sha256sum -c SHA256SUMS` in the download directory. Point the post-training entry at the enclosing directory; inference adapters consume its `model/` child.
 
@@ -99,18 +103,16 @@ The portable entry implements a **fresh model-only start**. It writes native tra
 
 The trainable actor and rollout policy are **Cosmos Edge Policy** (`model_type: cosmos3`). The policy adapter is `rlinf/models/embodiment/cosmos3/cosmos3_policy.py`; it calls `dreamrl_cosmos3.policy.load_cosmos3_action_policy`. This release does not train π0 or π0.5. The retained RLinf source tree also contains upstream model adapters, including OpenPI; those files are not selected by these recipes. The entry checks the actor/rollout model types before launching.
 
-The selected reference checkpoints are **Task1 round 70 and Task2 round 20**, both trained in the same frozen **C-group post-12k world model**. The initial action-policy weights are also the same for both tasks. These are policy-GRPO rounds; `12k` counts the earlier world-model post-training stage.
+Both tasks update **Cosmos Edge Policy** with GRPO in the same frozen **C-group post-12k world model**, starting from the same independent initial policy.
 
-| Recipe | LIBERO-Spatial task ID | Instruction | Language-cache ID | Selected GRPO round | Initial → selected simulator success | Historical best |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Task1](configs/grpo-task1.json) | 1 | Pick up the black bowl next to the ramekin and place it on the plate | 5 | 70 | 21/50 (42%) → 40/50 (80%) | **44/50 (88%) at round 72** |
-| [Task2](configs/grpo-task2.json) | 2 | Pick up the black bowl from table center and place it on the plate | 2 | 20 | 37/50 (74%) → 49/50 (98%) | **50/50 (100%) at round 16** |
+| Task | Initial simulator success | Historical best simulator success |
+| --- | --- | --- |
+| Task1 | 42% | **88% (44/50)** |
+| Task2 | 74% | **100% (50/50)** |
 
-These are **historical single-seed simulator results**, rechecked against all 50 per-episode outcomes at each selected checkpoint and its initial policy. They are not new evaluations, suite-wide scores, or a claim that the full historical campaigns ended at these rounds. [The result summary](docs/grpo-results.json) records outcomes and evaluation-weight identities; the trained GRPO output weights are not included among the three model packages above.
+These are historical single-seed simulator results. The best checkpoint is selected from each run's evaluations on the same 50 reset states; the score is not an independent held-out confirmation, a new evaluation, or a suite-wide score. All per-episode outcomes and recorded weight identities were rechecked. Technical task identities, training counters and checkpoint selection evidence are in [GRPO scope](docs/GRPO_SCOPE.md) and [the audited result data](docs/grpo-results.json).
 
-The historical best is a descriptive maximum over each run’s available evaluations on the same 50 reset states (101 Task1 checkpoints and 22 Task2 checkpoints, including round 0). It is not an independent held-out confirmation. The round-70 / round-20 values and historical maxima refer to different checkpoints. The result summary includes the complete audited curves and best-checkpoint outcomes.
-
-The example recipes set `runner.task2_paired.segment_end` to **70 / 20**, so the retained runner stops at the selected checkpoint boundary. Historical schedule maxima and their consistency guards remain intact; reducing only `runner.max_steps` would change that contract. Each round contains three denoising-step optimizer subupdates: 210 for Task1 and 60 for Task2. See [scope, counters and source alignment](docs/GRPO_SCOPE.md).
+The Task1 / Task2 policy downloads contain the tensors from the corresponding historical best checkpoint. Each example recipe stops at that checkpoint boundary through `runner.task2_paired.segment_end`; the original schedule maxima and their consistency guards remain intact.
 
 For each initial state, sample a **group of eight** policy trajectories. Each imagined episode has 15 chunks, i.e. 240 successor frames. Executed LIBERO 7-D actions are converted to raw rotation-6D 10-D controls for the frozen FD model. Preserve the original diffusion action chain for log-probability replay; it is not the same representation as the executed controls.
 
