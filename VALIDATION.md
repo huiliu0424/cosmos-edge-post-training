@@ -6,6 +6,7 @@
 - Both world models were restored from their source manifests with all 18 model members checked against source SHA-256 values.
 - The model-only exports preserve the tensor shard bytes. For each world model, all 8,784 tensor archive extents were checked and their serialization metadata inspected. Original DCP storage-path metadata was removed, and planner/storage extents were retained.
 - The independent policy-init source is checked against pinned source manifest and multipart ETags; publication SHA-256 values are computed locally. No pre-existing source SHA-256 is claimed for this artifact. All 8,784 tensor archives were inspected, storage-path metadata removed, and the 549 regular / 549 EMA tensor keys checked with the DCP metadata reader.
+- Historical maxima were checked against all 123 complete per-episode evaluation reports: Task1 round 72 = 44/50 (88%); Task2 round 16 = 50/50 (100%). These are descriptive maxima on repeatedly evaluated states, distinct from the selected round-70 / round-20 checkpoints.
 - Python source compilation and final publication content checks are recorded separately in the private release audit.
 - The Task2 runtime/configuration is aligned to the actual multi-node C-model run, including its counter/restore fixes; fresh replay clears historical resume admissions. Selected segment boundaries are 70 / 20, while original maximum-budget guards remain intact.
 

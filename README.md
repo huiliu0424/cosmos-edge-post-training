@@ -101,12 +101,14 @@ The trainable actor and rollout policy are **Cosmos Edge Policy** (`model_type: 
 
 The selected reference checkpoints are **Task1 round 70 and Task2 round 20**, both trained in the same frozen **C-group post-12k world model**. The initial action-policy weights are also the same for both tasks. These are policy-GRPO rounds; `12k` counts the earlier world-model post-training stage.
 
-| Recipe | LIBERO-Spatial task ID | Instruction | Language-cache ID | Selected GRPO round | Initial → selected simulator success |
-| --- | --- | --- | --- | --- | --- |
-| [Task1](configs/grpo-task1.json) | 1 | Pick up the black bowl next to the ramekin and place it on the plate | 5 | 70 | 21/50 (42%) → 40/50 (80%) |
-| [Task2](configs/grpo-task2.json) | 2 | Pick up the black bowl from table center and place it on the plate | 2 | 20 | 37/50 (74%) → 49/50 (98%) |
+| Recipe | LIBERO-Spatial task ID | Instruction | Language-cache ID | Selected GRPO round | Initial → selected simulator success | Historical best |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Task1](configs/grpo-task1.json) | 1 | Pick up the black bowl next to the ramekin and place it on the plate | 5 | 70 | 21/50 (42%) → 40/50 (80%) | **44/50 (88%) at round 72** |
+| [Task2](configs/grpo-task2.json) | 2 | Pick up the black bowl from table center and place it on the plate | 2 | 20 | 37/50 (74%) → 49/50 (98%) | **50/50 (100%) at round 16** |
 
 These are **historical single-seed simulator results**, rechecked against all 50 per-episode outcomes at each selected checkpoint and its initial policy. They are not new evaluations, suite-wide scores, or a claim that the full historical campaigns ended at these rounds. [The result summary](docs/grpo-results.json) records outcomes and evaluation-weight identities; the trained GRPO output weights are not included among the three model packages above.
+
+The historical best is a descriptive maximum over each run’s available evaluations on the same 50 reset states (101 Task1 checkpoints and 22 Task2 checkpoints, including round 0). It is not an independent held-out confirmation. The round-70 / round-20 values and historical maxima refer to different checkpoints. The result summary includes the complete audited curves and best-checkpoint outcomes.
 
 The example recipes set `runner.task2_paired.segment_end` to **70 / 20**, so the retained runner stops at the selected checkpoint boundary. Historical schedule maxima and their consistency guards remain intact; reducing only `runner.max_steps` would change that contract. Each round contains three denoising-step optimizer subupdates: 210 for Task1 and 60 for Task2. See [scope, counters and source alignment](docs/GRPO_SCOPE.md).
 

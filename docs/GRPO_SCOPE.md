@@ -23,6 +23,12 @@ The four canonical result files are marked complete. Their individual episode ou
 
 These are user-selected historical reference checkpoints, not newly run results or a claim of preregistered selection. The underlying campaigns can continue beyond these selected rounds. A checkpoint's presence and recorded weight digest do not mean its trained policy weights were re-downloaded or published with this code release. The three intended model downloads remain baseline world model, post-12k world model and policy-init.
 
+## Historical best versus selected checkpoint
+
+Task1's historical maximum is **44/50 = 88% at round 72** (216 optimizer subupdates). Task2's is **50/50 = 100% at round 16** (48 optimizer subupdates). All per-episode outcomes were rechecked for 101 complete Task1 evaluations and 22 complete Task2 evaluations. Each evaluation contains the exact 50 task/reset identities and the same frozen C-group post-12k world-model identity.
+
+These maxima describe the best checkpoint on the same repeatedly evaluated 50 reset states; they are not independently confirmed held-out estimates. They differ from the round-70 / round-20 reference checkpoints above. `grpo-results.json` contains the audited curves, best-checkpoint outcomes and recorded evaluation-weight digests. Current replay segment boundaries remain 70 / 20. Reaching the Task1 historical-best checkpoint would require continuing to round 72; Task2's round-16 checkpoint is saved within the existing segment.
+
 ## Stop at the selected boundary without changing the schedule contract
 
 A round collects/retains imagined trajectories and performs three denoising-step optimizer subupdates. Simulator episodes, diffusion sampling transitions and optimizer subupdates are different counters.
