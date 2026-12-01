@@ -20,7 +20,16 @@ See our [paper](https://arxiv.org/abs/2611.36926) for the method and experiments
 - **Joint multi-chunk training.** The world model minimizes the critic-estimated Wasserstein distance across consecutive chunks, together with flow matching for visual fidelity.
 - **Policy learning in imagination.** The aligned world model provides a frozen environment for closed-loop policy rollouts and trajectory-level reward feedback.
 
-This repository provides the Cosmos Edge world-model post-training and LIBERO-Spatial policy GRPO implementation. Implementation details and configuration examples are in the guides below.
+```mermaid
+flowchart LR
+    W[World model] --> A[Physical Dynamics Alignment]
+    A --> E[Aligned world model]
+    E --> O[Policy optimization]
+    P[Policy] --> O
+    O --> I[Improved policy]
+```
+
+Training instructions and implementation details are available in the guides below.
 
 ## Quick Start
 
@@ -28,20 +37,10 @@ This repository provides the Cosmos Edge world-model post-training and LIBERO-Sp
 2. [Model downloads and loading](docs/MODELS.md)
 3. [Dataset and asset preparation](docs/ASSETS.md)
 4. [World-model post-training](docs/POST_TRAINING.md)
-5. [Cosmos Edge Policy GRPO](docs/GRPO.md)
+5. [Policy optimization](docs/GRPO.md)
 6. [Policy evaluation](docs/EVALUATION.md)
 
-```bash
-git clone https://github.com/huiliu0424/cosmos-edge-post-training.git
-cd cosmos-edge-post-training
-python -m pip install -r requirements-tools.txt
-python -m tools.download_assets --asset all --destination assets
-python -m tools.download_models --variant baseline --destination checkpoints/baseline
-python -m tools.download_models --variant post-12k --destination checkpoints/post-12k
-python -m tools.download_models --variant policy-init --destination checkpoints/policy-init
-```
-
-The commands above download the inputs. Follow the setup and training guides to configure the GPU environment and launch training. Downloads use pinned revisions and SHA-256 verification; see [model versions](artifacts.json), [asset versions](assets.json) and [validation status](VALIDATION.md).
+See the linked guides for downloads, environment setup and training commands.
 
 ## Citation
 

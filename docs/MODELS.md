@@ -15,3 +15,17 @@ The two trained policy packages use a tensor-only PyTorch state dictionary, `pol
 
 After a model is published, use its immutable revision in `artifacts.json`, download the whole repository, and run `sha256sum -c SHA256SUMS` in the download directory. Point the post-training entry at the enclosing directory; inference adapters consume its `model/` child.
 
+
+## Download commands
+
+```bash
+git clone https://github.com/huiliu0424/cosmos-edge-post-training.git
+cd cosmos-edge-post-training
+python -m pip install -r requirements-tools.txt
+python -m tools.download_assets --asset all --destination assets
+python -m tools.download_models --variant baseline --destination checkpoints/baseline
+python -m tools.download_models --variant post-12k --destination checkpoints/post-12k
+python -m tools.download_models --variant policy-init --destination checkpoints/policy-init
+```
+
+These commands download and verify the inputs. Follow [Setup](SETUP.md) and the training guides to configure the GPU environment and launch training. Immutable model revisions are listed in [artifacts.json](../artifacts.json).

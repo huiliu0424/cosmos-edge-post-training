@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "size": 3340,
-      "sha256": "29b4ad23096e5f1d340004a3eacc09886ebb725cfe64cd0b6074e149061f7efb"
+      "size": 2722,
+      "sha256": "2b948bae05d5d4a9a490f0bd3f68fb3a59719e194978957b644e439d6ca246d7"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -108,8 +108,8 @@
     },
     {
       "path": "docs/MODELS.md",
-      "size": 1981,
-      "sha256": "7f83281ad41b59767d4203a614860261b02ed619b67eb856414ac37185b7aa65"
+      "size": 2720,
+      "sha256": "51ca464db5a15e4bfa656dd0b3ca1d951cce0bcbf3405cb0864151f7c1c02304"
     },
     {
       "path": "docs/POST_TRAINING.md",
