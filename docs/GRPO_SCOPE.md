@@ -37,4 +37,4 @@ Task1 uses its task-specific runtime and one node with eight GPUs. Task2 now use
 
 The Task2 configuration retains four nodes / sixteen GPUs: actor and rollout occupy global devices 0–7, imagined-environment workers occupy 8–15, and the fresh-state gate expects actor node counts `[4,4,0,0]`. Both tasks retain global batch and algorithm settings. The Task2 reference uses synchronous full-state checkpoints and asynchronous simulator evaluation of immutable snapshots. Fresh replay clears historical resume admissions and binds current source/weight receipts; historical admissions are never reused for the exported model package.
 
-These source/configuration checks and CPU tests do not establish a new distributed GPU reproduction. Fixed data, reward assets, reset pools, runtime dependencies and current deployment seals are still required as documented in the main README.
+These source/configuration checks and CPU tests do not establish a new distributed GPU reproduction. Fixed data, reward assets, reset pools and language caches are published with pinned downloads in [Datasets & Assets](ASSETS.md). Runtime dependencies and current deployment seals remain required.

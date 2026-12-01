@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".gitignore",
-      "size": 107,
-      "sha256": "8a08e8abe3a9fe32b091fb19de8db637446e0cd8b52120043c8e00770b9cad65"
+      "size": 116,
+      "sha256": "4b5de7f1f577645e3c9f8d4830f28ead3b779ba0a80a97ca5276b202833c4518"
     },
     {
       "path": "LICENSE",
@@ -13,23 +13,28 @@
     },
     {
       "path": "README.md",
-      "size": 16263,
-      "sha256": "d3242bdf5efc3739d203d332f90e3b70ebce3473a2985264d8c91a4387d72117"
+      "size": 4558,
+      "sha256": "bf53e52df9d979de149fbc512c57088a3264fe41682443b13e8b07c367e1a957"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "size": 357,
-      "sha256": "20ec1b710a7fde18fb8feaff50b71c5b7d19aee78f15ff688d832663e2811265"
+      "size": 663,
+      "sha256": "255951f6e5fc5d2928ef4508bea996489bf598075c5000725c7d281309cbb2ce"
     },
     {
       "path": "VALIDATION.md",
-      "size": 3919,
-      "sha256": "e1c44d1ccc46b8dde0042979a141947dde6900771a2a1bc0f7d74bf78e4ad615"
+      "size": 5597,
+      "sha256": "b7d646f1458ebf6524a0cd1a9f3c8468f53c1399bd2cb4e2fee5f7aed804741e"
     },
     {
       "path": "artifacts.json",
-      "size": 2577,
-      "sha256": "27e5b0d9cbf7efc518e71634efbc97df3849eab68379da552d1f64727d049f3b"
+      "size": 2745,
+      "sha256": "26e92d48e0b3a8b07d98fb7a5405e1a10e742953fe02b0b072b2af139aaeee2f"
+    },
+    {
+      "path": "assets.json",
+      "size": 2722,
+      "sha256": "4787c437acdfb80cfba261fb0f0a3ea57073cbc2b222efdf4dff0a9c69f14b88"
     },
     {
       "path": "configs/grpo-task1-bindings.json",
@@ -44,7 +49,7 @@
     {
       "path": "configs/grpo-task1.json",
       "size": 30590,
-      "sha256": "8e63184c3e9d8c4f4df91a793c4d69d90d63f2a171b6ce902c654f5860da6b0d"
+      "sha256": "01599564ac96465bac5a4f941a982e7e5ef6ed935dcd370521ee05855bc32aa5"
     },
     {
       "path": "configs/grpo-task2-bindings.json",
@@ -59,7 +64,7 @@
     {
       "path": "configs/grpo-task2.json",
       "size": 35877,
-      "sha256": "9ff4858491edd7569db4b88005edca858f2986658448272ec12b93e2b6ce953a"
+      "sha256": "4e018ddffc2660d060b6c2f3bd8bfa119e47ad4938517d12c7ce927578f3e350"
     },
     {
       "path": "configs/native-post-training.json",
@@ -77,14 +82,44 @@
       "sha256": "021c4bb7782e5ed3bb663f7774aa9cc85db3d656d18101aa3c479d0a8ca81676"
     },
     {
+      "path": "docs/ASSETS.md",
+      "size": 6690,
+      "sha256": "62da29744a981832539fec8b680cfc71e64350f2e9e10d0623e645764afaa334"
+    },
+    {
       "path": "docs/DATA.md",
-      "size": 1997,
-      "sha256": "25b604f4d65bd30f2b106712c324bf1ba65adbb93283eb8ff71f523bd553f3dc"
+      "size": 2099,
+      "sha256": "8e942e7b528f70f5b74cb5abb1b332e8859618fa6d85f2335c1390c8ddbfa724"
+    },
+    {
+      "path": "docs/EVALUATION.md",
+      "size": 1310,
+      "sha256": "9c343354d8196a0e96474f60a1b50a57e989c5c711713ce5c98fd7e4ef968a04"
+    },
+    {
+      "path": "docs/GRPO.md",
+      "size": 6173,
+      "sha256": "bd68abf63f711258ab21b283facde87b218c83d52f3756e81df80cbae1413cdf"
     },
     {
       "path": "docs/GRPO_SCOPE.md",
-      "size": 4428,
-      "sha256": "b5068ceadd226312bafd54cf3cd87e39be7d6d23f8cb52f7bb1f093f3f83165f"
+      "size": 4482,
+      "sha256": "c092a42729490c35280032724fb4b2a19877685ed2f14ad481eebc92c060a248"
+    },
+    {
+      "path": "docs/MODELS.md",
+      "size": 1981,
+      "sha256": "7f83281ad41b59767d4203a614860261b02ed619b67eb856414ac37185b7aa65"
+    },
+    {
+      "path": "docs/POST_TRAINING.md",
+      "size": 2866,
+      "sha256": "5eb12b7dbaf6a66369c27930bd9c4dfdc0823c0693582377d9ac2c91d16ca8c5"
+    },
+    {
+      "path": "docs/SETUP.md",
+      "size": 1581,
+      "sha256": "f93680fe0ccf1f466a436da2afe3bcb748aa8ba293ccdf69472a154cdf229f81"
     },
     {
       "path": "docs/grpo-results.json",
@@ -1739,7 +1774,7 @@
     {
       "path": "grpo/task1/rlinf/envs/world_model/cosmos3_edge_imagined_task2.py",
       "size": 63623,
-      "sha256": "ccfb9ad975348a3d57e960c0e7dcfc2ceed2eccdde01fe872fc2eeaf36b531f8"
+      "sha256": "e8704440e4f6b79164519f05a7f07f2b235ad5879c0685833b2ca81544e433d6"
     },
     {
       "path": "grpo/task1/rlinf/envs/world_model/dreamdojo_actor_env.py",
@@ -2464,7 +2499,7 @@
     {
       "path": "grpo/task1/rlinf/models/embodiment/reward/shared_experimental_videomae_reward_model.py",
       "size": 33618,
-      "sha256": "ac97d2d1f7cef64840aa3df3b9a995666eb6d6e06416944a9dc0e378600e8ff5"
+      "sha256": "1985b5c783a097576be90986197d46306bf5ef2d9a4c4350cb9334e77c03a8f3"
     },
     {
       "path": "grpo/task1/rlinf/models/embodiment/reward/vlm_reward_model.py",
@@ -2644,7 +2679,7 @@
     {
       "path": "grpo/task1/rlinf/runners/embodied_runner.py",
       "size": 404492,
-      "sha256": "1d8ef682ecdc81979fb315d510139d99284e4c3d1b7dc5afacfa24c519d20c9b"
+      "sha256": "047e33c28ba0c51fd81e76c9119b45de48aa0d52a5f95c4fd08e8864993c96bf"
     },
     {
       "path": "grpo/task1/rlinf/runners/offline_runner.py",
@@ -5204,7 +5239,7 @@
     {
       "path": "grpo/task2/rlinf/envs/world_model/cosmos3_edge_imagined_task2.py",
       "size": 63621,
-      "sha256": "91e58db9f5e89444ab2b2d84c7cdbde2a7c3f4e1997b5cd679f27c22939fe70b"
+      "sha256": "e8c2d1e02d151db52186fd2d80c1cb37664e1f63c512ef1106627099b9be7d23"
     },
     {
       "path": "grpo/task2/rlinf/envs/world_model/dreamdojo_actor_env.py",
@@ -5929,7 +5964,7 @@
     {
       "path": "grpo/task2/rlinf/models/embodiment/reward/shared_experimental_videomae_reward_model.py",
       "size": 33618,
-      "sha256": "ac97d2d1f7cef64840aa3df3b9a995666eb6d6e06416944a9dc0e378600e8ff5"
+      "sha256": "1985b5c783a097576be90986197d46306bf5ef2d9a4c4350cb9334e77c03a8f3"
     },
     {
       "path": "grpo/task2/rlinf/models/embodiment/reward/vlm_reward_model.py",
@@ -6109,7 +6144,7 @@
     {
       "path": "grpo/task2/rlinf/runners/embodied_runner.py",
       "size": 405333,
-      "sha256": "933a0f2c6380a90788bebfc8bddebcdb76599b29abcf53a09fb79795260368dc"
+      "sha256": "c0cac12aeb24c7f3f4623ec089df468fcc5bf59a5c3436d98284944b7558eb07"
     },
     {
       "path": "grpo/task2/rlinf/runners/offline_runner.py",
@@ -7177,6 +7212,11 @@
       "sha256": "cf596870dfe46e66f8c1b8b22e0834bd63fc0ee2be87d1857f6dbd4e83a395d8"
     },
     {
+      "path": "tests/test_assets.py",
+      "size": 2576,
+      "sha256": "4379905408d757c97bc684934f2dc0e0bce7712176106eb542fa0e1531341053"
+    },
+    {
       "path": "tests/test_conditional_feature_critic.py",
       "size": 2683,
       "sha256": "cdefbb7f0ec6fdb4a25047148b037ea70a4787d2f06f9f88f65ecde04b0f3631"
@@ -7202,9 +7242,19 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "tools/bind_assets.py",
+      "size": 2997,
+      "sha256": "b86b200e72fbd28cf51060920591dee2340b80be6672239453b2c143dddb39b2"
+    },
+    {
       "path": "tools/bind_policy_init.py",
       "size": 3350,
       "sha256": "0c488ef5f64213838cfacbccb63b75a6e920d05cb53ec7a7ac478be1644493af"
+    },
+    {
+      "path": "tools/download_assets.py",
+      "size": 5073,
+      "sha256": "613a6032bb5dc7160d019ef963df47747f14efb954e9f33ef0f3b55514ec1261"
     },
     {
       "path": "tools/download_models.py",

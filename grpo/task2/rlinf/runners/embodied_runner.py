@@ -8986,7 +8986,7 @@ class EmbodiedRunner:
             or configured.get("fd_uri") != expected_fd_uri
             or configured.get("fd_manifest_sha256") != expected_fd_manifest
             or configured.get("reward_model_sha256")
-            != "87e63ed6c5dc46c3a06f1738435ff3d64a02531193dad2d37d34bb5d9f24b439"
+            != "ef27c8e70279ef57c63f387dfa358488a19ba9359fbc6c364d45cebcd73650d1"
             or configured.get("reward_model_threshold") != 0.869612455368042
             or configured.get("reward_model_top_k") != 2
             or configured.get("terminal_success_reward") != 5.0

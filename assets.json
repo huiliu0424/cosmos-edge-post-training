@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "status": "published",
+  "assets": {
+    "reward": {
+      "repo_id": "Emily-Hui-123/Cosmos-Edge-Reward",
+      "repo_type": "model",
+      "revision": "4c145012769e86b3643110c49c8c8125b98c9b61",
+      "public": true,
+      "manifest_sha256": "45ced278bf57ff13b3251b1b61c90789333551d3d84064372771ff74a816676b",
+      "remote_hashes_verified": true,
+      "anonymous_full_download_verified": true,
+      "verified_files": 5,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "complete": true,
+      "time": 1796129012.0535908
+    },
+    "language": {
+      "repo_id": "Emily-Hui-123/Cosmos-Edge-Language-Cache",
+      "repo_type": "dataset",
+      "revision": "0f22836e787ac4f4707ab86573159fb43aa3fff7",
+      "public": true,
+      "manifest_sha256": "c0305e950852b2fd92d20284d3c6349213820323540f0b93c33e85309d24edf0",
+      "remote_hashes_verified": true,
+      "anonymous_full_download_verified": true,
+      "verified_files": 5,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "complete": true,
+      "time": 1796129048.9047103
+    },
+    "reset-task1": {
+      "repo_id": "Emily-Hui-123/Cosmos-Edge-Reset-Task1",
+      "repo_type": "dataset",
+      "revision": "6eb478117a29f4ca63ffc4d8cbe67fca0e02eaa8",
+      "public": true,
+      "manifest_sha256": "9e2b1acd70a4c395bc0e37f08e4cc5b4a9c81f655970aea6e39d479cf9feab9b",
+      "remote_hashes_verified": true,
+      "anonymous_full_download_verified": true,
+      "verified_files": 59,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "complete": true,
+      "time": 1796129072.9214299
+    },
+    "reset-task2": {
+      "repo_id": "Emily-Hui-123/Cosmos-Edge-Reset-Task2",
+      "repo_type": "dataset",
+      "revision": "84842e3faeba9c9f756e8149ed8fd6ad08d00138",
+      "public": true,
+      "manifest_sha256": "2d236a397448e0a6b7c805d99ef275ca1ee24f2550bef45d66b32b1ccdc61219",
+      "remote_hashes_verified": true,
+      "anonymous_full_download_verified": true,
+      "verified_files": 59,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "complete": true,
+      "time": 1796129102.4816234
+    },
+    "rollouts": {
+      "repo_id": "Emily-Hui-123/Cosmos-Edge-Paired-Rollouts",
+      "repo_type": "dataset",
+      "revision": "da0183e0c5d5733cd960941db9ee9da5a16d9e05",
+      "public": true,
+      "manifest_sha256": "612e76d1ae10562cca529e1ba8da37f85e3b9da5df476e5c06c42c91b1427297",
+      "remote_hashes_verified": true,
+      "anonymous_full_download_verified": true,
+      "verified_files": 9,
+      "commit_message": "upload ckpt",
+      "commit_description": "",
+      "complete": true,
+      "time": 1796129231.2415211
+    }
+  }
+}

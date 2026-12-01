@@ -1,6 +1,6 @@
 # Data and alignment contract
 
-FD post-training uses fixed paired front/wrist rollout trajectories: 2,000 training episodes and 500 heldout episodes across ten LIBERO-Spatial tasks. No heldout frames are used for student, critic or feature calibration updates. This release does not claim that the corpus is bundled with the two world models.
+FD post-training uses fixed paired front/wrist rollout trajectories: 2,000 training episodes and 500 heldout episodes across ten LIBERO-Spatial tasks. No heldout frames are used for student, critic or feature calibration updates. The corpus is published separately from the model weights; download it using [Datasets & Assets](ASSETS.md).
 
 The corpus has:
 
@@ -11,6 +11,6 @@ The corpus has:
 
 Each training block uses its initial image followed by 16 **post-action** observations and the matching 16 executed controls. For a nonzero starting chunk the initial observation is the last real post-action frame before that chunk. Subsequent online boundaries are generated, detached, decoded and quantized by the supplied implementation. The critic's real-video branch uses real future video; initial observation and actions are detached conditions.
 
-For exact replay, obtain and verify the fixed corpus and split. Regenerating trajectories from another policy, reset pool, simulator build or seed does not recreate the original dataset automatically. New data meeting this contract supports method reproduction, with that distinction reported.
+For exact replay, download and verify the published fixed corpus and split. Regenerating trajectories from another policy, reset pool, simulator build or seed does not recreate the original dataset automatically. New data meeting this contract supports method reproduction, with that distinction reported.
 
-GRPO needs a separate task-specific 50-state reset pool with completion/manifest evidence. Task IDs and language-cache IDs are in the README. Data-generation, reset and simulator APIs are available in the task runtime, but new pool sealing and reference parity must be performed for a new deployment.
+GRPO uses the published task-specific 50-state reset pools with completion/manifest evidence. Task IDs and language-cache IDs are in [Datasets & Assets](ASSETS.md). The exported pool receipts retain numerical identities while removing private paths. Use the binding tool to verify their current hashes. Reference parity must still be checked for a new deployment.

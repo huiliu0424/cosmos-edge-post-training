@@ -63,8 +63,10 @@
     }
   },
   "dependencies": {
-    "reward_model": "Separate frozen checkpoint required",
-    "rollout_dataset": "Fixed paired rollout dataset required for exact post-training replay",
-    "initial_observation_pools": "50 states per task, with matching language/cache identities"
+    "reward_model": "Published; see assets.json:reward",
+    "rollout_dataset": "Published fixed paired corpus; see assets.json:rollouts",
+    "initial_observation_pools": "Published; see assets.json:reset-task1 and reset-task2",
+    "language_cache": "Published; see assets.json:language",
+    "runtime": "Processor, VAE, V-JEPA and simulator/GPU environment remain separate runtime dependencies; see docs/SETUP.md"
   }
 }

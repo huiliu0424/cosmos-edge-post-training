@@ -9,3 +9,5 @@ outputs/
 *.pt
 *.pth
 .cache/
+
+assets/

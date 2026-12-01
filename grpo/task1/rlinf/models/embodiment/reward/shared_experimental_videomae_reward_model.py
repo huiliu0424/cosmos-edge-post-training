@@ -49,7 +49,7 @@ _SHARED_RM_URI = (
     "parity_policy_init/seed42/candidate/train/checkpoint.pt"
 )
 _SHARED_RM_SHA256 = (
-    "87e63ed6c5dc46c3a06f1738435ff3d64a02531193dad2d37d34bb5d9f24b439"
+    "ef27c8e70279ef57c63f387dfa358488a19ba9359fbc6c364d45cebcd73650d1"
 )
 _SHARED_RM_THRESHOLD = 0.869612455368042
 _SHARED_RM_TOP_K = 2
